@@ -1,0 +1,1073 @@
+{
+  "repository_url": "https://github.com/Myngruan/minicurso-cobol.git",
+  "repository_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol",
+  "output_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol",
+  "status": "parcial",
+  "started_at": "2026-04-17T10:11:24.635932",
+  "finished_at": "2026-04-17T10:12:04.851042",
+  "duration_seconds": 40.21511,
+  "total_files_scanned": 29,
+  "total_files_converted": 29,
+  "aggregated_metrics": {
+    "total_lines_cobol": 783,
+    "total_lines_java": 0,
+    "total_paragraphs": 37,
+    "paragraphs_converted": 37,
+    "total_variables": 80,
+    "variables_converted": 80,
+    "total_commands": 0,
+    "commands_supported": 470,
+    "commands_unsupported": 15,
+    "conversion_rate_percent": 96.91,
+    "todos_generated": 36,
+    "copybooks_found": 0,
+    "copybooks_missing": 0,
+    "external_calls": 0,
+    "file_operations": 0
+  },
+  "file_reports": [
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\repeticao-1.COB",
+      "java_files": [
+        "Repeticao1.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 2.612,
+      "metrics": {
+        "total_lines_cobol": 13,
+        "total_lines_java": 0,
+        "total_paragraphs": 2,
+        "paragraphs_converted": 2,
+        "total_variables": 0,
+        "variables_converted": 0,
+        "total_commands": 0,
+        "commands_supported": 3,
+        "commands_unsupported": 1,
+        "conversion_rate_percent": 75.0,
+        "todos_generated": 2
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\repeticao-1.COB",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "END PROGRAM YOUR-PROGRAM-NAME",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\repeticao-1.COB",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-3.cbl",
+      "java_files": [
+        "Exercicio3.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 2.625,
+      "metrics": {
+        "total_lines_cobol": 24,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 3,
+        "variables_converted": 3,
+        "total_commands": 0,
+        "commands_supported": 7,
+        "commands_unsupported": 1,
+        "conversion_rate_percent": 87.5,
+        "todos_generated": 2
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-3.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "END PROGRAM YOUR-PROGRAM-NAME",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-3.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-18.cbl",
+      "java_files": [
+        "Exercicio18.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 2.649,
+      "metrics": {
+        "total_lines_cobol": 56,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 4,
+        "variables_converted": 4,
+        "total_commands": 0,
+        "commands_supported": 34,
+        "commands_unsupported": 1,
+        "conversion_rate_percent": 97.14,
+        "todos_generated": 3
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-18.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "END PROGRAM YOUR-PROGRAM-NAME",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-18.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        },
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-18.cbl",
+          "line_number": 0,
+          "description": "Código gerado por regras possui chaves, parênteses ou aspas desbalanceados.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "structural_validation_failed"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\condicional-1.COB",
+      "java_files": [
+        "Condicional0001.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 2.686,
+      "metrics": {
+        "total_lines_cobol": 23,
+        "total_lines_java": 0,
+        "total_paragraphs": 2,
+        "paragraphs_converted": 2,
+        "total_variables": 1,
+        "variables_converted": 1,
+        "total_commands": 0,
+        "commands_supported": 11,
+        "commands_unsupported": 1,
+        "conversion_rate_percent": 91.67,
+        "todos_generated": 3
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\condicional-1.COB",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "END PROGRAM CONDICIONAL0001",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\condicional-1.COB",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        },
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\condicional-1.COB",
+          "line_number": 0,
+          "description": "Código gerado por regras possui chaves, parênteses ou aspas desbalanceados.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "structural_validation_failed"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\repeticao-3.COB",
+      "java_files": [
+        "Repeticao003.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 2.774,
+      "metrics": {
+        "total_lines_cobol": 14,
+        "total_lines_java": 0,
+        "total_paragraphs": 2,
+        "paragraphs_converted": 2,
+        "total_variables": 1,
+        "variables_converted": 1,
+        "total_commands": 0,
+        "commands_supported": 3,
+        "commands_unsupported": 1,
+        "conversion_rate_percent": 75.0,
+        "todos_generated": 2
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\repeticao-3.COB",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "END PROGRAM REPETICAO003",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\repeticao-3.COB",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\calcular-area.cbl",
+      "java_files": [
+        "CalcularArea.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 2.822,
+      "metrics": {
+        "total_lines_cobol": 17,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 3,
+        "variables_converted": 3,
+        "total_commands": 0,
+        "commands_supported": 7,
+        "commands_unsupported": 1,
+        "conversion_rate_percent": 87.5,
+        "todos_generated": 2
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\calcular-area.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "END PROGRAM CALCULAR-AREA",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\calcular-area.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\repeticao-2.COB",
+      "java_files": [
+        "Repeticao002.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 3.196,
+      "metrics": {
+        "total_lines_cobol": 13,
+        "total_lines_java": 0,
+        "total_paragraphs": 2,
+        "paragraphs_converted": 2,
+        "total_variables": 1,
+        "variables_converted": 1,
+        "total_commands": 0,
+        "commands_supported": 3,
+        "commands_unsupported": 1,
+        "conversion_rate_percent": 75.0,
+        "todos_generated": 2
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\repeticao-2.COB",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "END PROGRAM REPETICAO002",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\repeticao-2.COB",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-17.cbl",
+      "java_files": [
+        "Exercicio17.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 3.466,
+      "metrics": {
+        "total_lines_cobol": 30,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 3,
+        "variables_converted": 3,
+        "total_commands": 0,
+        "commands_supported": 11,
+        "commands_unsupported": 1,
+        "conversion_rate_percent": 91.67,
+        "todos_generated": 2
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-17.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "END PROGRAM YOUR-PROGRAM-NAME",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-17.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\condicional-2.COB",
+      "java_files": [
+        "Condicional0002.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 3.75,
+      "metrics": {
+        "total_lines_cobol": 27,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 1,
+        "variables_converted": 1,
+        "total_commands": 0,
+        "commands_supported": 13,
+        "commands_unsupported": 1,
+        "conversion_rate_percent": 92.86,
+        "todos_generated": 3
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\condicional-2.COB",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "END PROGRAM CONDICIONAL0002",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\condicional-2.COB",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        },
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\condicional-2.COB",
+          "line_number": 0,
+          "description": "Código gerado por regras possui chaves, parênteses ou aspas desbalanceados.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "structural_validation_failed"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-16.cbl",
+      "java_files": [
+        "Exercicio16.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 3.78,
+      "metrics": {
+        "total_lines_cobol": 27,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 2,
+        "variables_converted": 2,
+        "total_commands": 0,
+        "commands_supported": 10,
+        "commands_unsupported": 1,
+        "conversion_rate_percent": 90.91,
+        "todos_generated": 2
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-16.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "END PROGRAM YOUR-PROGRAM-NAME",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-16.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-8.cbl",
+      "java_files": [
+        "Exercicio8.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 1.566,
+      "metrics": {
+        "total_lines_cobol": 24,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 3,
+        "variables_converted": 3,
+        "total_commands": 0,
+        "commands_supported": 6,
+        "commands_unsupported": 1,
+        "conversion_rate_percent": 85.71,
+        "todos_generated": 3
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-8.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "END PROGRAM YOUR-PROGRAM-NAME",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-8.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        },
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-8.cbl",
+          "line_number": 0,
+          "description": "Código gerado por regras possui chaves, parênteses ou aspas desbalanceados.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "structural_validation_failed"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-7.cbl",
+      "java_files": [
+        "Exercicio7.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 1.639,
+      "metrics": {
+        "total_lines_cobol": 25,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 3,
+        "variables_converted": 3,
+        "total_commands": 0,
+        "commands_supported": 7,
+        "commands_unsupported": 1,
+        "conversion_rate_percent": 87.5,
+        "todos_generated": 3
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-7.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "END PROGRAM YOUR-PROGRAM-NAME",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-7.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        },
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-7.cbl",
+          "line_number": 0,
+          "description": "Código gerado por regras possui chaves, parênteses ou aspas desbalanceados.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "structural_validation_failed"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-5.cbl",
+      "java_files": [
+        "Exercicio5.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 1.743,
+      "metrics": {
+        "total_lines_cobol": 31,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 5,
+        "variables_converted": 5,
+        "total_commands": 0,
+        "commands_supported": 10,
+        "commands_unsupported": 1,
+        "conversion_rate_percent": 90.91,
+        "todos_generated": 2
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-5.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "END PROGRAM YOUR-PROGRAM-NAME",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-5.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-6.cbl",
+      "java_files": [
+        "Exercicio6.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 1.717,
+      "metrics": {
+        "total_lines_cobol": 29,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 4,
+        "variables_converted": 4,
+        "total_commands": 0,
+        "commands_supported": 9,
+        "commands_unsupported": 1,
+        "conversion_rate_percent": 90.0,
+        "todos_generated": 2
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-6.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "END PROGRAM YOUR-PROGRAM-NAME",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-6.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-9.cbl",
+      "java_files": [
+        "Exercicio9.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 1.657,
+      "metrics": {
+        "total_lines_cobol": 25,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 3,
+        "variables_converted": 3,
+        "total_commands": 0,
+        "commands_supported": 7,
+        "commands_unsupported": 1,
+        "conversion_rate_percent": 87.5,
+        "todos_generated": 2
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-9.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "END PROGRAM YOUR-PROGRAM-NAME",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-9.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\fibonacci.cbl",
+      "java_files": [
+        "Fibonacci.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 4.603,
+      "metrics": {
+        "total_lines_cobol": 24,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 5,
+        "variables_converted": 5,
+        "total_commands": 0,
+        "commands_supported": 1,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 1
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\fibonacci.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-2.cbl",
+      "java_files": [
+        "YourProgramName.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 22.308,
+      "metrics": {
+        "total_lines_cobol": 23,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 2,
+        "variables_converted": 2,
+        "total_commands": 0,
+        "commands_supported": 18,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\variaveis.COB",
+      "java_files": [
+        "Variaveis.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 23.295,
+      "metrics": {
+        "total_lines_cobol": 29,
+        "total_lines_java": 0,
+        "total_paragraphs": 0,
+        "paragraphs_converted": 0,
+        "total_variables": 5,
+        "variables_converted": 5,
+        "total_commands": 0,
+        "commands_supported": 24,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-12.cbl",
+      "java_files": [
+        "YourProgramName.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 23.759,
+      "metrics": {
+        "total_lines_cobol": 29,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 1,
+        "variables_converted": 1,
+        "total_commands": 0,
+        "commands_supported": 18,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-11.cbl",
+      "java_files": [
+        "YourProgramName.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 24.273,
+      "metrics": {
+        "total_lines_cobol": 29,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 3,
+        "variables_converted": 3,
+        "total_commands": 0,
+        "commands_supported": 21,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-1.cbl",
+      "java_files": [
+        "YourProgramName.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 25.045,
+      "metrics": {
+        "total_lines_cobol": 15,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 2,
+        "variables_converted": 2,
+        "total_commands": 0,
+        "commands_supported": 21,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-14.cbl",
+      "java_files": [
+        "YourProgramName.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 27.069,
+      "metrics": {
+        "total_lines_cobol": 29,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 2,
+        "variables_converted": 2,
+        "total_commands": 0,
+        "commands_supported": 22,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\fatorial.cbl",
+      "java_files": [
+        "Fatorial.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 27.1,
+      "metrics": {
+        "total_lines_cobol": 26,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 5,
+        "variables_converted": 5,
+        "total_commands": 0,
+        "commands_supported": 29,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\nivel.COB",
+      "java_files": [
+        "Nivel.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 27.385,
+      "metrics": {
+        "total_lines_cobol": 29,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 1,
+        "variables_converted": 1,
+        "total_commands": 0,
+        "commands_supported": 24,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-13.cbl",
+      "java_files": [
+        "YourProgramName.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 28.696,
+      "metrics": {
+        "total_lines_cobol": 35,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 3,
+        "variables_converted": 3,
+        "total_commands": 0,
+        "commands_supported": 28,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-15.cbl",
+      "java_files": [
+        "YourProgramName.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 32.443,
+      "metrics": {
+        "total_lines_cobol": 27,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 3,
+        "variables_converted": 3,
+        "total_commands": 0,
+        "commands_supported": 23,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-10.cbl",
+      "java_files": [
+        "YourProgramName.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 33.953,
+      "metrics": {
+        "total_lines_cobol": 26,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 3,
+        "variables_converted": 3,
+        "total_commands": 0,
+        "commands_supported": 25,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\exercicios\\exercicio-4.cbl",
+      "java_files": [
+        "YourProgramName.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 34.069,
+      "metrics": {
+        "total_lines_cobol": 28,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 4,
+        "variables_converted": 4,
+        "total_commands": 0,
+        "commands_supported": 32,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Labes\\agente-conversao-cobol\\repositorios\\minicurso-cobol\\exemplos\\calculadora.cob",
+      "java_files": [
+        "Calculadora.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 40.085,
+      "metrics": {
+        "total_lines_cobol": 56,
+        "total_lines_java": 0,
+        "total_paragraphs": 6,
+        "paragraphs_converted": 6,
+        "total_variables": 4,
+        "variables_converted": 4,
+        "total_commands": 0,
+        "commands_supported": 43,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    }
+  ],
+  "global_warnings": [],
+  "assumptions": [
+    "Variáveis PIC 9 são mapeadas para int/long baseado no tamanho",
+    "Variáveis PIC X são mapeadas para String",
+    "Variáveis com V (decimal) são mapeadas para BigDecimal",
+    "Parágrafos COBOL são convertidos para métodos públicos",
+    "WORKING-STORAGE são convertidos para campos privados da classe"
+  ],
+  "limitations": [
+    "EXEC SQL requer conversão manual para JDBC/JPA",
+    "EXEC CICS requer conversão manual para API REST",
+    "Copybooks não resolvidos geram stubs",
+    "Aritmética de ponto fixo pode ter diferenças de precisão"
+  ]
+}
